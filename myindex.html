@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guessing game</title>
+    <link rel="stylesheet" href="mystyle.css">
+  </head>
+
+  <body>
+    <div class="game-container">
+      <h1>Guess the number!</h1>
+      <p class="game-instruction">
+        I'm thinking of a number between 1 and 100. Can you guess it?
+      </p>
+      <div class="game-area">
+        <div class="game-input-section">
+            <input type="number" id="guessInput" placeholder="Enter your Guess" min="1" max="100">
+            <button id="guessBtn">Guess </button>
+        </div>
+        <div class="game-attempts-container">
+            <p> Attempts: <span class="attempts">0</span> </p>
+        </div>
+        <div class="message"></div>
+        <button class="new-game-button">New Game</button>
+      </div>
+    </div>
+    <script src="newscript.js"></script>
+  </body>
+</html>

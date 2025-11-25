@@ -1,0 +1,178 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root {
+--primary-color1:#667eea;
+--primary-color2:#764ba2;
+--primary-color3:#555;
+--primary-color4:#fff;
+--primary-color5:#4a5568;
+--primary-color6:#718096;
+--primary-color7:#e2e8f0;
+--primary-color8:#4299e1;
+--primary-color9:#fed7d7;
+--primary-color10:#c53030;
+--primary-color11:#feb2b2;
+--primary-color12:#e53e3e;
+--primary-color13:#c6f6d5;
+--primary-color14:#38a169;
+--primary-color15:#9ae6b4;
+--primary-color16:#48bb78;
+--primary-color17:#3182ce;
+} 
+html {
+    font-size: 62.5%;
+}
+ 
+body {
+    font-family: 'Arial', sans-serif;
+    background:linear-gradient(to right,var(--primary-color1), var(--primary-color2));
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--primary-color3);
+
+}
+.game-container {
+    background-color: var(--primary-color4);
+    padding: 2.6rem;
+    border-radius: 1.6rem;
+    text-align: center;
+    max-width: 50.6rem;
+    width: 90%;
+}
+h1 {
+    color: var(--primary-color5);
+    margin-bottom: 1rem ;
+    font-size: 2.5rem;
+}
+.game-instruction {
+    color:var(--primary-color6);
+    font-size: 1.6rem;
+    margin-bottom: 2.6rem;
+}
+.game-input-section {
+    margin-bottom: 2rem;
+}
+#guessInput {
+    padding: 1.4rem;
+    font-size: 1.8rem;
+    border: 2px solid var(--primary-color7);
+    border-radius: 8px;
+    width: 20.6rem;
+    margin-right: 1.6rem;
+    text-align: center;
+}
+#guessInput:focus {
+    outline: none;
+    border-color: var(--primary-color8);
+     /* box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1) */
+}
+#guessBtn {
+     padding: 12px 24px;
+    font-size: 1.1rem;
+    background: var(--primary-color8);
+    color: var(--primary-color4);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+#guessBtn:hover {
+    background: var(--primary-color17);
+}
+.game-attempts-container {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--primary-color5);
+    margin-bottom: 2.1rem;
+}
+.message {
+    min-height: 7rem;
+    font-size: 1.9rem;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    font-weight: bold;
+}
+.message.error {
+    background: var(--primary-color9);
+    color: var(--primary-color10);
+    border: 2px solid var(--primary-color2);
+}
+.message.too-low {
+    background: var(--primary-color13);
+    color: var(--primary-color14);
+    border: 2px solid var(--primary-color15);
+}
+
+.message.too-high {
+    background: var(--primary-color9);
+    color: var(--primary-color12);
+    border:2px solid var(--primary-color11);
+    
+}
+
+.message.correct {
+    background: var(--primary-color13);
+    color: var(--primary-color14);
+    border: 2px solid var(--primary-color15);
+    
+}
+.new-game-button {
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    background: var(--primary-color16);
+    color: var(--primary-color4);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.new-game-button:hover {
+    background: var(--primary-color14);
+}
+@media(max-width:600px) {
+    .game-container {
+         padding: 2rem;
+        margin: 1.5rem;
+    }
+     .game-instruction {
+        font-size: 1rem;
+    }
+    h1 {
+        font-size: 1.4rem;
+    }
+
+    #guessInput {
+        width: 100%;
+        max-width: 180px;
+        margin-bottom: 0.75rem;
+        font-size: 1rem;
+    }
+
+    #guessBtn {
+        padding: 0.625rem 1.25rem;
+        font-size: 1rem;
+    }
+
+    .game-attempts-container {
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+    }
+
+    .message {
+        font-size: 1.1rem;
+        min-height: 50px;
+        padding: 0.75rem;
+    }
+
+    .new-game-button {
+        padding: 0.625rem 1.5rem;
+        font-size: 1rem;
+    }
+}
